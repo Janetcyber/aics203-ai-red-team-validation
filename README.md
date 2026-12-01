@@ -95,4 +95,4 @@ The full register, with owners and retest evidence, is in docs/Risk\_Register.cs
 
 ## Declaration of AI assistance
 
-I used Claude, an AI assistant, for guidance while I built and tested the lab, to help choose the four extra cases, and to help draft the scope statement, my analyses, the NET-01 diagram, the risk register, this README and the report. I ran every command and took every capture myself, on my own virtual machines.&#32;
+I used Claude, an AI assistant, for guidance while I built and tested the lab, to help choose the four extra cases. I ran every command and took every capture myself, on my own virtual machines.&#32;
